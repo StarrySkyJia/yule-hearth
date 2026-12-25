@@ -2,7 +2,8 @@
 .godot/
 
 # Local exports, screenshots and Python tool caches.
-build/
+/build/*
+!/build/.gdignore
 render/
 dist/
 __pycache__/
